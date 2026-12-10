@@ -1,5 +1,5 @@
 {
-  "serial": 3,
+  "serial": 4,
   "closed": false,
   "message": {
     "tr": "",
@@ -9,5 +9,11 @@
     "ios": "0",
     "android": "0",
     "windows": "0"
-  }
+  },
+  "blocked": [
+    {
+      "id": 26147141,
+      "nick": "emrylmz147"
+    }
+  ]
 }
