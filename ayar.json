@@ -1,6 +1,13 @@
 {
-  "serial": 1,
-  "closed": false,
-  "message": { "tr": "", "en": "" },
-  "min_build": { "ios": "0", "android": "0", "windows": "0" }
+  "serial": 2,
+  "closed": true,
+  "message": {
+    "tr": "Deneme: ModDeck uzaktan kapatıldı.",
+    "en": "Test: ModDeck was closed remotely."
+  },
+  "min_build": {
+    "ios": "0",
+    "android": "0",
+    "windows": "0"
+  }
 }
