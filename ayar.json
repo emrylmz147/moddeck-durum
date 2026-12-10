@@ -1,0 +1,6 @@
+{
+  "serial": 1,
+  "closed": false,
+  "message": { "tr": "", "en": "" },
+  "min_build": { "ios": "0", "android": "0", "windows": "0" }
+}
